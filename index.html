@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walima Invitation — Faiyag Abdul Aziz &amp; Nahian Nusaiba</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --maroon-deep: #3d0c18;
+      --maroon: #641528;
+      --gold: #d4af37;
+      --gold-soft: #f5e6b3;
+      --cream: #fcf8f1;
+      --card: #ffffff;
+      --text: #2a181c;
+      --muted: #6b5358;
+      --border: #eadbc2;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .sans {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    header {
+      min-height: 94vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 2.75rem 1.25rem;
+      color: #fffaf0;
+      background:
+        radial-gradient(circle at top, rgba(212, 175, 55, 0.25), transparent 55%),
+        linear-gradient(160deg, var(--maroon-deep) 0%, var(--maroon) 60%, #4b0f1e 100%);
+      border-bottom: 4px solid var(--gold);
+    }
+    .hero-box {
+      width: 100%;
+      max-width: 780px;
+      padding: 2.5rem 1.5rem;
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      border-radius: 20px;
+      background: rgba(36, 7, 14, 0.36);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .arabic {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.45rem, 4vw, 2.1rem);
+      color: var(--gold-soft);
+      line-height: 1.5;
+    }
+    .bismillah {
+      margin: 0 0 1.25rem;
+      font-size: 0.9rem;
+      font-style: italic;
+      color: #fef3c7;
+    }
+    .salam {
+      margin: 0 0 0.4rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+      letter-spacing: 0.04em;
+    }
+    .invite-line {
+      margin: 0 auto 1.2rem;
+      max-width: 610px;
+      font-size: 1.02rem;
+      color: #fffaf0;
+    }
+    .invite-line strong {
+      color: #fef3c7;
+    }
+    h1 {
+      margin: 0.2rem 0 0.35rem;
+      font-size: clamp(2.1rem, 6vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #fffdf7;
+      line-height: 1.2;
+    }
+    .amp {
+      display: inline-block;
+      color: var(--gold);
+      font-style: italic;
+      padding: 0 0.25rem;
+    }
+    .parents-line {
+      margin: 0.35rem auto 1.5rem;
+      max-width: 560px;
+      font-size: 0.98rem;
+      color: var(--gold-soft);
+    }
+    .date-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      padding: 0.7rem 1.4rem;
+      margin-bottom: 1.5rem;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fffdf7;
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .date-day {
+      font-size: 1.65rem;
+      color: var(--gold);
+      padding: 0 0.75rem;
+      border-left: 1px solid rgba(212, 175, 55, 0.45);
+      border-right: 1px solid rgba(212, 175, 55, 0.45);
+    }
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.65rem;
+      max-width: 440px;
+      margin: 0 auto 1.6rem;
+    }
+    .cd-box {
+      padding: 0.72rem 0.4rem;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .cd-num {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fffdf7;
+    }
+    .cd-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+    .blessings {
+      margin: 0;
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--gold-soft);
+      letter-spacing: 0.06em;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2.75rem 1.25rem 3.25rem;
+      display: grid;
+      gap: 1.75rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 18px;
+      padding: 1.9rem 1.5rem;
+      box-shadow: 0 8px 24px rgba(61, 12, 24, 0.05);
+      text-align: center;
+    }
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.55rem;
+      color: var(--maroon);
+    }
+    .venue-name {
+      margin: 0 0 0.25rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .hall-name {
+      display: inline-block;
+      margin: 0.25rem 0 0.65rem;
+      padding: 0.28rem 0.9rem;
+      border-radius: 999px;
+      background: #f9efd8;
+      border: 1px solid var(--gold);
+      color: var(--maroon);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .detail {
+      margin: 0.25rem 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 1.1rem;
+    }
+    .call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.5rem;
+      border-radius: 999px;
+      background: var(--maroon);
+      color: #fffdf7;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+    }
+    .call-btn:hover {
+      background: #7d1d34;
+    }
+    footer {
+      text-align: center;
+      padding: 0 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (max-width: 640px) {
+      .hero-box {
+        padding: 2rem 1.1rem;
+      }
+      .date-badge {
+        gap: 0.55rem;
+        padding: 0.6rem 0.95rem;
+        font-size: 0.84rem;
+      }
+      .date-day {
+        font-size: 1.35rem;
+        padding: 0 0.55rem;
+      }
+      .countdown {
+        gap: 0.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero-box">
+      <p class="arabic" dir="rtl" lang="ar">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="bismillah">&ldquo;In the name of Almighty Allah, the most Gracious &amp; the most Merciful&rdquo;</p>
+
+      <p class="salam">Assalamu Alaikum,</p>
+      <p class="invite-line">
+        We, <strong>Dr. Faisal Aziz Chowdhury</strong> &amp; <strong>Dr. Saima Parvin</strong><br />
+        cordially invite you to honour us with your presence &amp; blessings at the Walima of our son
+      </p>
+
+      <h1>
+        Faiyag Abdul Aziz<br />
+        <span class="amp">&amp;</span><br />
+        Nahian Nusaiba
+      </h1>
+      <p class="parents-line">
+        daughter of<br />
+        <strong>Mr. Asad Iftakher &amp; Mrs. Nasima Akter</strong>
+      </p>
+
+      <div class="date-badge sans" aria-label="Friday, 01 January 2027 at 7:30 PM">
+        <span>Friday</span>
+        <span class="date-day">01</span>
+        <span>January 2027 &bull; 7:30 PM</span>
+      </div>
+
+      <div class="countdown sans" aria-label="Countdown to the Walima">
+        <div class="cd-box"><span id="cd-days" class="cd-num">0</span><span class="cd-label">Days</span></div>
+        <div class="cd-box"><span id="cd-hours" class="cd-num">0</span><span class="cd-label">Hours</span></div>
+        <div class="cd-box"><span id="cd-mins" class="cd-num">0</span><span class="cd-label">Mins</span></div>
+        <div class="cd-box"><span id="cd-secs" class="cd-num">0</span><span class="cd-label">Secs</span></div>
+      </div>
+
+      <p class="blessings">&ldquo;Blessings Only&rdquo;</p>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="venue-heading">
+      <h2 id="venue-heading">Venue</h2>
+      <p class="venue-name">Phoenix Convention Centre</p>
+      <span class="hall-name sans">DIVINE HALL</span>
+      <p class="detail sans">Phoenix Plaza, Tejgaon, Dhaka.</p>
+      <p class="detail sans">Friday, 01 January 2027 &bull; 7:30 pm</p>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p class="detail sans">For directions or assistance, please call:</p>
+      <div class="contact-row sans">
+        <a class="call-btn" href="tel:01819406014">01819406014</a>
+        <a class="call-btn" href="tel:01817030170">01817030170</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &ldquo;Blessings Only&rdquo; &bull; Dr. Faisal Aziz Chowdhury &amp; Dr. Saima Parvin
+  </footer>
+
+  <script>
+    const walimaTime = new Date("2027-01-01T19:30:00+06:00").getTime();
+
+    function updateCountdown() {
+      const diff = Math.max(0, walimaTime - Date.now());
+      document.getElementById("cd-days").textContent = Math.floor(diff / (1000 * 60 * 60 * 24));
+      document.getElementById("cd-hours").textContent = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      document.getElementById("cd-mins").textContent = Math.floor((diff / (1000 * 60)) % 60);
+      document.getElementById("cd-secs").textContent = Math.floor((diff / 1000) % 60);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
